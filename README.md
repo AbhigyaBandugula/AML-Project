@@ -1,1 +1,2 @@
 Using RNA-seq data from the GDC’s TARGET-AML cohort, various feature selection, dimensionality reduction, machine learning, and differential expression analysis methods were applied to find the differences in expression between Primary and Recurrent Acute Myeloid Leukemia patients. Here is the code for the collection and analysis of the RNA-Seq data.
+Please contact abhigya.bandugula@gmail.com if you have any questions regarding this research.
